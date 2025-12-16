@@ -1,0 +1,488 @@
+2025-12-15 18:09:56,996 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:09:57,030 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 18:09:57,067 - INFO - Manual body type selected: slim
+2025-12-15 18:09:57,123 - INFO - App session ended
+2025-12-15 18:09:57,696 - WARNING - From G:\fitstyler\venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-12-15 18:10:07,667 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:10:07,678 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 18:10:07,691 - INFO - Photo uploaded – starting analysis
+2025-12-15 18:10:08,995 - INFO - Body type detected: athletic
+2025-12-15 18:10:09,922 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 18:10:10,118 - INFO - Temp photo cleaned up
+2025-12-15 18:10:10,123 - INFO - App session ended
+2025-12-15 18:10:20,256 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:10:20,262 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 18:10:20,270 - INFO - Photo uploaded – starting analysis
+2025-12-15 18:10:21,092 - INFO - Body type detected: athletic
+2025-12-15 18:10:21,258 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 18:10:21,498 - INFO - Temp photo cleaned up
+2025-12-15 18:10:21,505 - INFO - Outfit suggestions button clicked
+2025-12-15 18:10:22,856 - INFO - Generating outfit suggestions...
+2025-12-15 18:10:22,865 - INFO - Loading faiss with AVX2 support.
+2025-12-15 18:10:22,959 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-15 18:10:23,055 - INFO - Polished suggestions generated: 10
+2025-12-15 18:10:23,055 - INFO - Trend critique done: 10 suggestions
+2025-12-15 18:10:23,056 - INFO - Filtered suggestions: 4
+2025-12-15 18:10:23,057 - INFO - Showing 3 outfits to user
+2025-12-15 18:10:26,670 - INFO - App session ended
+2025-12-15 18:11:07,917 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:11:07,966 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 18:11:07,970 - INFO - Cache cleared by user
+2025-12-15 18:11:08,164 - INFO - Photo uploaded – starting analysis
+2025-12-15 18:11:09,350 - INFO - Body type detected: athletic
+2025-12-15 18:11:09,541 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 18:11:09,730 - INFO - Temp photo cleaned up
+2025-12-15 18:11:09,737 - INFO - App session ended
+2025-12-15 18:11:19,127 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:11:19,226 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 18:11:19,372 - INFO - Manual body type selected: slim
+2025-12-15 18:11:19,434 - INFO - App session ended
+2025-12-15 18:11:29,428 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:11:29,437 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$48
+2025-12-15 18:11:29,618 - INFO - Manual body type selected: slim
+2025-12-15 18:11:29,648 - INFO - App session ended
+2025-12-15 18:11:31,911 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:11:31,922 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$483
+2025-12-15 18:11:31,930 - INFO - Manual body type selected: slim
+2025-12-15 18:11:31,934 - INFO - App session ended
+2025-12-15 18:11:43,020 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:11:43,028 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$483
+2025-12-15 18:11:43,036 - INFO - Manual body type selected: slim
+2025-12-15 18:11:43,039 - INFO - Outfit suggestions button clicked
+2025-12-15 18:11:44,532 - INFO - Generating outfit suggestions...
+2025-12-15 18:11:44,568 - INFO - Polished suggestions generated: 10
+2025-12-15 18:11:44,570 - INFO - Trend critique done: 10 suggestions
+2025-12-15 18:11:44,573 - INFO - Filtered suggestions: 7
+2025-12-15 18:11:44,576 - INFO - Showing 3 outfits to user
+2025-12-15 18:11:48,388 - INFO - App session ended
+2025-12-15 18:13:10,187 - INFO - Use pytorch device_name: cpu
+2025-12-15 18:13:10,188 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-15 18:13:16,615 - INFO - Use pytorch device_name: cpu
+2025-12-15 18:13:16,615 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-15 18:13:21,527 - INFO - App started – AI-FitStyler loading...
+2025-12-15 18:13:21,535 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$483
+2025-12-15 18:13:21,586 - INFO - Manual body type selected: slim
+2025-12-15 18:13:21,625 - INFO - Outfit suggestions button clicked
+2025-12-15 18:13:22,935 - INFO - Generating outfit suggestions...
+2025-12-15 18:13:23,024 - INFO - Polished suggestions generated: 10
+2025-12-15 18:13:23,025 - INFO - Trend critique done: 10 suggestions
+2025-12-15 18:13:23,028 - INFO - Filtered suggestions: 7
+2025-12-15 18:13:23,029 - INFO - Showing 3 outfits to user
+2025-12-15 18:13:27,293 - INFO - App session ended
+2025-12-15 21:43:33,341 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:43:33,354 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 21:43:33,360 - INFO - Manual body type selected: slim
+2025-12-15 21:43:33,379 - INFO - App session ended
+2025-12-15 21:43:33,957 - WARNING - From G:\fitstyler\venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-12-15 21:44:52,731 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:44:52,739 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 21:44:52,754 - INFO - Manual body type selected: slim
+2025-12-15 21:44:52,763 - INFO - App session ended
+2025-12-15 21:46:23,525 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:46:23,531 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 21:46:23,539 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:46:25,189 - INFO - Body type detected: curvy
+2025-12-15 21:46:25,765 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:46:25,888 - INFO - Temp photo cleaned up
+2025-12-15 21:46:25,894 - INFO - App session ended
+2025-12-15 21:46:35,273 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:46:35,283 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 21:46:35,295 - INFO - Manual body type selected: slim
+2025-12-15 21:46:35,301 - INFO - App session ended
+2025-12-15 21:49:13,377 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:13,392 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-15 21:49:13,402 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:14,019 - INFO - Body type detected: athletic
+2025-12-15 21:49:14,131 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:14,304 - INFO - Temp photo cleaned up
+2025-12-15 21:49:14,309 - INFO - App session ended
+2025-12-15 21:49:24,292 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:24,319 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:49:24,336 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:24,917 - INFO - Body type detected: athletic
+2025-12-15 21:49:25,041 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:25,222 - INFO - Temp photo cleaned up
+2025-12-15 21:49:25,227 - INFO - App session ended
+2025-12-15 21:49:26,001 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:26,007 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:49:26,013 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:26,573 - INFO - Body type detected: athletic
+2025-12-15 21:49:26,687 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:26,847 - INFO - Temp photo cleaned up
+2025-12-15 21:49:26,852 - INFO - Outfit suggestions button clicked
+2025-12-15 21:49:28,127 - INFO - Generating outfit suggestions...
+2025-12-15 21:49:28,135 - INFO - Loading faiss with AVX2 support.
+2025-12-15 21:49:28,184 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-15 21:49:28,282 - INFO - Polished suggestions generated: 10
+2025-12-15 21:49:28,282 - INFO - Trend critique done: 10 suggestions
+2025-12-15 21:49:28,283 - INFO - Filtered suggestions: 5
+2025-12-15 21:49:28,284 - INFO - Showing 3 outfits to user
+2025-12-15 21:49:31,585 - INFO - App session ended
+2025-12-15 21:49:42,296 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:42,313 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$500
+2025-12-15 21:49:42,325 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:42,520 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:42,528 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$500
+2025-12-15 21:49:42,534 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:42,977 - INFO - Body type detected: athletic
+2025-12-15 21:49:43,760 - INFO - Body type detected: athletic
+2025-12-15 21:49:43,872 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:44,038 - INFO - Temp photo cleaned up
+2025-12-15 21:49:44,042 - INFO - Outfit suggestions button clicked
+2025-12-15 21:49:45,244 - INFO - Generating outfit suggestions...
+2025-12-15 21:49:45,296 - INFO - Polished suggestions generated: 10
+2025-12-15 21:49:45,297 - INFO - Trend critique done: 10 suggestions
+2025-12-15 21:49:45,298 - INFO - Filtered suggestions: 7
+2025-12-15 21:49:45,300 - INFO - Showing 3 outfits to user
+2025-12-15 21:49:48,182 - INFO - App session ended
+2025-12-15 21:49:53,197 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:53,215 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:49:53,227 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:53,834 - INFO - Body type detected: athletic
+2025-12-15 21:49:53,964 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:54,144 - INFO - Temp photo cleaned up
+2025-12-15 21:49:54,149 - INFO - App session ended
+2025-12-15 21:49:57,323 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:49:57,340 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:49:57,353 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:49:57,922 - INFO - Body type detected: athletic
+2025-12-15 21:49:58,029 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:49:58,215 - INFO - Temp photo cleaned up
+2025-12-15 21:49:58,219 - INFO - Outfit suggestions button clicked
+2025-12-15 21:49:59,452 - INFO - Generating outfit suggestions...
+2025-12-15 21:49:59,488 - INFO - Polished suggestions generated: 10
+2025-12-15 21:49:59,489 - INFO - Trend critique done: 10 suggestions
+2025-12-15 21:49:59,489 - INFO - Filtered suggestions: 7
+2025-12-15 21:49:59,492 - INFO - Showing 3 outfits to user
+2025-12-15 21:50:02,442 - INFO - App session ended
+2025-12-15 21:51:21,383 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:51:21,413 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:51:21,427 - INFO - Manual body type selected: slim
+2025-12-15 21:51:21,448 - INFO - App session ended
+2025-12-15 21:51:58,404 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:51:58,419 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:51:58,436 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:51:59,263 - INFO - Body type detected: athletic
+2025-12-15 21:51:59,396 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:51:59,622 - INFO - Temp photo cleaned up
+2025-12-15 21:51:59,629 - INFO - App session ended
+2025-12-15 21:52:03,979 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:52:04,013 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:52:04,032 - INFO - Manual body type selected: slim
+2025-12-15 21:52:04,048 - INFO - App session ended
+2025-12-15 21:54:29,998 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:54:30,024 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:54:30,057 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:54:31,229 - INFO - Body type detected: athletic
+2025-12-15 21:54:31,411 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:54:31,680 - INFO - Temp photo cleaned up
+2025-12-15 21:54:31,693 - INFO - App session ended
+2025-12-15 21:54:40,612 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:54:40,656 - INFO - User inputs: Gender=male, Occasion=party, Budget=$500
+2025-12-15 21:54:40,687 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:54:41,432 - INFO - Body type detected: athletic
+2025-12-15 21:54:41,560 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:54:41,748 - INFO - Temp photo cleaned up
+2025-12-15 21:54:41,752 - INFO - Outfit suggestions button clicked
+2025-12-15 21:54:43,060 - INFO - Showing 3 outfits to user
+2025-12-15 21:54:47,352 - INFO - App session ended
+2025-12-15 21:54:54,004 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:54:54,048 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$500
+2025-12-15 21:54:54,065 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:54:54,805 - INFO - Body type detected: athletic
+2025-12-15 21:54:54,962 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:54:55,185 - INFO - Temp photo cleaned up
+2025-12-15 21:54:55,197 - INFO - App session ended
+2025-12-15 21:54:59,776 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:54:59,819 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$500
+2025-12-15 21:54:59,848 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:55:00,562 - INFO - Body type detected: athletic
+2025-12-15 21:55:00,698 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:55:00,923 - INFO - Temp photo cleaned up
+2025-12-15 21:55:00,927 - INFO - Outfit suggestions button clicked
+2025-12-15 21:55:02,237 - INFO - Showing 3 outfits to user
+2025-12-15 21:55:05,945 - INFO - App session ended
+2025-12-15 21:55:13,954 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:55:13,962 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:55:13,976 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:55:14,722 - INFO - Body type detected: athletic
+2025-12-15 21:55:14,882 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:55:15,111 - INFO - Temp photo cleaned up
+2025-12-15 21:55:15,116 - INFO - App session ended
+2025-12-15 21:55:22,259 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:55:22,271 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:55:22,288 - INFO - Manual body type selected: slim
+2025-12-15 21:55:23,344 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:55:23,357 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:55:23,374 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:55:24,127 - INFO - Body type detected: unknown
+2025-12-15 21:55:24,273 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-15 21:55:24,446 - INFO - Temp photo cleaned up
+2025-12-15 21:55:24,452 - INFO - App session ended
+2025-12-15 21:55:31,394 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:55:31,430 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:55:31,473 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:55:32,282 - INFO - Body type detected: unknown
+2025-12-15 21:55:32,429 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-15 21:55:32,601 - INFO - Temp photo cleaned up
+2025-12-15 21:55:32,606 - INFO - Outfit suggestions button clicked
+2025-12-15 21:55:33,955 - INFO - Generating outfit suggestions...
+2025-12-15 21:55:34,049 - INFO - Polished suggestions generated: 10
+2025-12-15 21:55:34,051 - INFO - Trend critique done: 10 suggestions
+2025-12-15 21:55:34,051 - INFO - Filtered suggestions: 3
+2025-12-15 21:55:34,053 - INFO - Showing 3 outfits to user
+2025-12-15 21:55:37,998 - INFO - App session ended
+2025-12-15 21:58:00,681 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:00,706 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:00,732 - INFO - Manual body type selected: slim
+2025-12-15 21:58:00,758 - INFO - App session ended
+2025-12-15 21:58:09,857 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:09,872 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:09,889 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:58:10,830 - INFO - Body type detected: athletic
+2025-12-15 21:58:11,072 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:58:11,370 - INFO - Temp photo cleaned up
+2025-12-15 21:58:11,375 - INFO - App session ended
+2025-12-15 21:58:12,869 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:12,893 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:12,915 - INFO - Manual body type selected: slim
+2025-12-15 21:58:12,928 - INFO - App session ended
+2025-12-15 21:58:37,245 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:37,258 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:37,268 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:58:38,296 - INFO - Body type detected: athletic
+2025-12-15 21:58:38,523 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:58:38,726 - INFO - Temp photo cleaned up
+2025-12-15 21:58:38,731 - INFO - App session ended
+2025-12-15 21:58:42,966 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:42,988 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:43,042 - INFO - Manual body type selected: slim
+2025-12-15 21:58:43,052 - INFO - App session ended
+2025-12-15 21:58:49,980 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:50,003 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:50,022 - INFO - Photo uploaded – starting analysis
+2025-12-15 21:58:50,928 - INFO - Body type detected: athletic
+2025-12-15 21:58:51,138 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 21:58:51,347 - INFO - Temp photo cleaned up
+2025-12-15 21:58:51,352 - INFO - App session ended
+2025-12-15 21:58:52,503 - INFO - App started – AI-FitStyler loading...
+2025-12-15 21:58:52,536 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 21:58:52,554 - INFO - Manual body type selected: slim
+2025-12-15 21:58:52,574 - INFO - App session ended
+2025-12-15 22:02:44,674 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:02:44,701 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 22:02:44,731 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:02:46,377 - INFO - Body type detected: athletic
+2025-12-15 22:02:46,763 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 22:02:47,110 - INFO - Temp photo cleaned up
+2025-12-15 22:02:47,154 - INFO - App session ended
+2025-12-15 22:02:52,339 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:02:52,369 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$100
+2025-12-15 22:02:52,400 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:02:53,258 - INFO - Body type detected: athletic
+2025-12-15 22:02:53,401 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 22:02:53,710 - INFO - Temp photo cleaned up
+2025-12-15 22:02:53,713 - INFO - Outfit suggestions button clicked
+2025-12-15 22:02:55,007 - INFO - Showing 3 outfits to user
+2025-12-15 22:03:00,350 - INFO - App session ended
+2025-12-15 22:03:07,731 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:07,791 - INFO - User inputs: Gender=male, Occasion=party, Budget=$100
+2025-12-15 22:03:07,805 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:03:08,747 - INFO - Body type detected: athletic
+2025-12-15 22:03:09,033 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 22:03:09,402 - INFO - Temp photo cleaned up
+2025-12-15 22:03:09,409 - INFO - App session ended
+2025-12-15 22:03:11,626 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:11,661 - INFO - User inputs: Gender=male, Occasion=party, Budget=$100
+2025-12-15 22:03:11,676 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:03:12,597 - INFO - Body type detected: athletic
+2025-12-15 22:03:12,869 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-15 22:03:13,082 - INFO - Temp photo cleaned up
+2025-12-15 22:03:13,089 - INFO - Outfit suggestions button clicked
+2025-12-15 22:03:14,378 - INFO - Generating outfit suggestions...
+2025-12-15 22:03:14,428 - INFO - Polished suggestions generated: 10
+2025-12-15 22:03:14,431 - INFO - Trend critique done: 10 suggestions
+2025-12-15 22:03:14,431 - INFO - Filtered suggestions: 6
+2025-12-15 22:03:14,434 - INFO - Showing 3 outfits to user
+2025-12-15 22:03:18,939 - INFO - App session ended
+2025-12-15 22:03:30,026 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:30,061 - INFO - User inputs: Gender=male, Occasion=party, Budget=$100
+2025-12-15 22:03:30,088 - INFO - Manual body type selected: slim
+2025-12-15 22:03:30,120 - INFO - App session ended
+2025-12-15 22:03:31,662 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:31,693 - INFO - User inputs: Gender=male, Occasion=party, Budget=$100
+2025-12-15 22:03:31,700 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:03:32,373 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:32,384 - INFO - User inputs: Gender=female, Occasion=party, Budget=$100
+2025-12-15 22:03:32,405 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:03:32,942 - INFO - Body type detected: unknown
+2025-12-15 22:03:33,950 - INFO - Body type detected: unknown
+2025-12-15 22:03:34,207 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-15 22:03:34,538 - INFO - Temp photo cleaned up
+2025-12-15 22:03:34,551 - INFO - App session ended
+2025-12-15 22:03:40,129 - INFO - App started – AI-FitStyler loading...
+2025-12-15 22:03:40,160 - INFO - User inputs: Gender=female, Occasion=party, Budget=$100
+2025-12-15 22:03:40,169 - INFO - Photo uploaded – starting analysis
+2025-12-15 22:03:41,067 - INFO - Body type detected: unknown
+2025-12-15 22:03:41,256 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-15 22:03:41,454 - INFO - Temp photo cleaned up
+2025-12-15 22:03:41,460 - INFO - Outfit suggestions button clicked
+2025-12-15 22:03:42,746 - INFO - Generating outfit suggestions...
+2025-12-15 22:03:42,891 - INFO - Polished suggestions generated: 10
+2025-12-15 22:03:42,892 - INFO - Trend critique done: 10 suggestions
+2025-12-15 22:03:42,894 - INFO - Filtered suggestions: 5
+2025-12-15 22:03:42,897 - INFO - Showing 3 outfits to user
+2025-12-15 22:03:47,621 - INFO - App session ended
+2025-12-16 11:38:12,267 - INFO - App started – AI-FitStyler loading...
+2025-12-16 11:38:12,512 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 11:38:12,522 - INFO - Manual body type selected: slim
+2025-12-16 11:38:12,531 - INFO - App session ended
+2025-12-16 11:38:12,956 - WARNING - From G:\fitstyler\venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-12-16 11:41:44,200 - INFO - App started – AI-FitStyler loading...
+2025-12-16 11:41:44,216 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 11:41:44,235 - INFO - Photo uploaded – starting analysis
+2025-12-16 11:41:46,476 - INFO - Body type detected: athletic
+2025-12-16 11:41:47,349 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-16 11:41:47,929 - INFO - Temp photo cleaned up
+2025-12-16 11:41:47,934 - INFO - App session ended
+2025-12-16 11:41:57,044 - INFO - App started – AI-FitStyler loading...
+2025-12-16 11:41:57,054 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 11:41:57,079 - INFO - Photo uploaded – starting analysis
+2025-12-16 11:41:57,860 - INFO - Body type detected: athletic
+2025-12-16 11:41:58,075 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-16 11:41:58,338 - INFO - Temp photo cleaned up
+2025-12-16 11:41:58,343 - INFO - Outfit suggestions button clicked
+2025-12-16 11:41:59,685 - INFO - Generating outfit suggestions...
+2025-12-16 11:41:59,752 - INFO - Loading faiss with AVX2 support.
+2025-12-16 11:42:00,816 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-16 11:42:03,396 - INFO - Polished suggestions generated: 10
+2025-12-16 11:42:03,409 - INFO - Trend critique done: 10 suggestions
+2025-12-16 11:42:03,412 - INFO - Filtered suggestions: 4
+2025-12-16 11:42:03,416 - INFO - Showing 3 outfits to user
+2025-12-16 11:42:14,867 - INFO - App session ended
+2025-12-16 18:37:31,985 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:37:32,049 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:37:32,097 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:37:33,446 - INFO - Body type detected: unknown
+2025-12-16 18:37:33,615 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-16 18:37:33,940 - INFO - Temp photo cleaned up
+2025-12-16 18:37:33,948 - INFO - App session ended
+2025-12-16 18:37:59,514 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:37:59,525 - INFO - User inputs: Gender=female, Occasion=casual, Budget=$50
+2025-12-16 18:37:59,561 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:38:00,658 - INFO - Body type detected: unknown
+2025-12-16 18:38:00,833 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-16 18:38:01,473 - INFO - Temp photo cleaned up
+2025-12-16 18:38:01,473 - INFO - App session ended
+2025-12-16 18:38:04,222 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:38:04,232 - INFO - User inputs: Gender=female, Occasion=casual, Budget=$50
+2025-12-16 18:38:04,242 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:38:04,644 - INFO - Body type detected: unknown
+2025-12-16 18:38:04,745 - INFO - Skin tone detected: dark, Palette length: 6
+2025-12-16 18:38:04,893 - INFO - Temp photo cleaned up
+2025-12-16 18:38:04,893 - INFO - Outfit suggestions button clicked
+2025-12-16 18:38:06,203 - INFO - Generating outfit suggestions...
+2025-12-16 18:38:06,258 - INFO - Polished suggestions generated: 10
+2025-12-16 18:38:06,258 - INFO - Trend critique done: 10 suggestions
+2025-12-16 18:38:06,258 - INFO - Filtered suggestions: 3
+2025-12-16 18:38:06,258 - INFO - Showing 3 outfits to user
+2025-12-16 18:38:09,151 - INFO - App session ended
+2025-12-16 18:38:59,867 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:38:59,878 - INFO - User inputs: Gender=female, Occasion=casual, Budget=$50
+2025-12-16 18:38:59,910 - INFO - Manual body type selected: slim
+2025-12-16 18:38:59,921 - INFO - App session ended
+2025-12-16 18:39:00,876 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:39:00,892 - INFO - User inputs: Gender=female, Occasion=casual, Budget=$50
+2025-12-16 18:39:00,907 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:39:01,830 - INFO - Body type detected: athletic
+2025-12-16 18:39:01,993 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-16 18:39:02,313 - INFO - Temp photo cleaned up
+2025-12-16 18:39:02,322 - INFO - App session ended
+2025-12-16 18:39:23,876 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:39:23,910 - INFO - User inputs: Gender=female, Occasion=casual, Budget=$50
+2025-12-16 18:39:23,931 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:39:24,754 - INFO - Body type detected: athletic
+2025-12-16 18:39:24,999 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-16 18:39:25,298 - INFO - Temp photo cleaned up
+2025-12-16 18:39:25,302 - INFO - Outfit suggestions button clicked
+2025-12-16 18:39:26,530 - INFO - Generating outfit suggestions...
+2025-12-16 18:39:26,570 - INFO - Polished suggestions generated: 10
+2025-12-16 18:39:26,572 - INFO - Trend critique done: 10 suggestions
+2025-12-16 18:39:26,572 - INFO - Filtered suggestions: 0
+2025-12-16 18:39:26,578 - WARNING - No outfits available – showing warning
+2025-12-16 18:39:26,583 - INFO - App session ended
+2025-12-16 18:39:39,955 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:39:39,973 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:39:39,995 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:39:40,836 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:39:40,852 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:39:40,871 - INFO - Photo uploaded – starting analysis
+2025-12-16 18:39:40,939 - INFO - Body type detected: athletic
+2025-12-16 18:39:42,530 - INFO - Body type detected: athletic
+2025-12-16 18:39:42,746 - INFO - Skin tone detected: fair, Palette length: 6
+2025-12-16 18:39:42,997 - INFO - Temp photo cleaned up
+2025-12-16 18:39:43,002 - INFO - Outfit suggestions button clicked
+2025-12-16 18:39:44,276 - INFO - Showing 3 outfits to user
+2025-12-16 18:39:48,846 - INFO - App session ended
+2025-12-16 18:44:06,613 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:44:06,634 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:44:06,646 - INFO - Manual body type selected: slim
+2025-12-16 18:44:06,660 - INFO - App session ended
+2025-12-16 18:46:46,707 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:46:46,727 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:46:46,744 - INFO - Manual body type selected: slim
+2025-12-16 18:46:46,749 - INFO - Outfit suggestions button clicked
+2025-12-16 18:46:48,024 - INFO - Generating outfit suggestions...
+2025-12-16 18:46:48,062 - INFO - Polished suggestions generated: 10
+2025-12-16 18:46:48,062 - INFO - Trend critique done: 10 suggestions
+2025-12-16 18:46:48,062 - INFO - Filtered suggestions: 4
+2025-12-16 18:46:48,072 - INFO - Showing 3 outfits to user
+2025-12-16 18:46:52,316 - INFO - App session ended
+2025-12-16 18:47:28,926 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:47:28,929 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:47:35,769 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:47:35,770 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:47:41,895 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:47:41,933 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:47:41,964 - INFO - Manual body type selected: slim
+2025-12-16 18:47:41,998 - INFO - App session ended
+2025-12-16 18:47:50,952 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:47:50,964 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:47:50,990 - INFO - Manual body type selected: slim
+2025-12-16 18:47:51,005 - INFO - Outfit suggestions button clicked
+2025-12-16 18:48:24,166 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:48:24,167 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:48:31,159 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:48:31,159 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:48:37,285 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:48:37,301 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:48:37,320 - INFO - Manual body type selected: slim
+2025-12-16 18:48:37,334 - INFO - App session ended
+2025-12-16 18:48:49,711 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:48:49,730 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:48:49,741 - INFO - Manual body type selected: slim
+2025-12-16 18:48:49,759 - INFO - Outfit suggestions button clicked
+2025-12-16 18:49:00,174 - INFO - Showing 3 outfits to user
+2025-12-16 18:49:04,260 - INFO - App session ended
+2025-12-16 18:51:52,110 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:51:52,131 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:51:52,148 - INFO - Manual body type selected: slim
+2025-12-16 18:51:52,163 - INFO - App session ended
+2025-12-16 18:52:11,154 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:52:11,160 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:52:17,112 - INFO - Use pytorch device_name: cpu
+2025-12-16 18:52:17,114 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-16 18:52:21,989 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:52:21,989 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:52:21,996 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:52:23,006 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:52:23,014 - INFO - Manual body type selected: slim
+2025-12-16 18:52:23,023 - INFO - App session ended
+2025-12-16 18:54:13,084 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:54:17,549 - INFO - App started – AI-FitStyler loading...
+2025-12-16 18:54:17,569 - INFO - User inputs: Gender=male, Occasion=casual, Budget=$50
+2025-12-16 18:54:17,588 - INFO - Manual body type selected: slim
+2025-12-16 18:54:17,603 - INFO - App session ended
